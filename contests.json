@@ -44,7 +44,7 @@
   "deadline" : "2027.02.22 ~ 2027.02.26",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202610120066",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "2027 동계 청소년 IT학술대회 및 대학생 IT논문경진대회",
@@ -52,7 +52,7 @@
   "deadline" : "2026.11.02 ~ 2027.01.15",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611020040",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "2026 제4회 전남광주 북구청장배 전국 아마추어 e스포츠 대회",
@@ -60,7 +60,7 @@
   "deadline" : "2026.10.19 ~ 2026.12.27",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611020032",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "제2회 교원그룹과 함께하는 루브 골드버그 머신 콘테스트 아시아 대표 선발대회",
@@ -68,7 +68,7 @@
   "deadline" : "2026.11.19 ~ 2027.01.17",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611160022",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "HACK:ON AI Game Hackathon 2026",
@@ -76,23 +76,15 @@
   "deadline" : "2026.11.16 ~ 2026.12.12",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611160001",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : true
-}, {
-  "title" : "2027 MOBIS Robotics Challenge 현대모비스 로보틱스 경진대회",
-  "host" : "현대모비스",
-  "deadline" : "2026.11.09 ~ 2026.12.04",
-  "description" : "",
-  "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611070019",
-  "collectedDate" : "2026-12-04",
-  "isDev" : false
 }, {
   "title" : "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
   "host" : "Superb AI × BDAI",
   "deadline" : "2026.11.16 ~ 2027.01.10",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611170034",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : true
 }, {
   "title" : "제 3회 스마트그리드 아이디어 공모전",
@@ -100,7 +92,7 @@
   "deadline" : "2026.11.16 ~ 2026.12.24",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611190035",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "2026 saaskr 게임 어워드",
@@ -108,7 +100,7 @@
   "deadline" : "2026.10.21 ~ 2026.12.20",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611130021",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : true
 }, {
   "title" : "2027 협성장학생 선발",
@@ -116,7 +108,7 @@
   "deadline" : "2026.12.14 ~ 2027.01.04",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611230032",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "2026 서울 야간경제 활성화 해커톤 (Dopamine Seoul 24)",
@@ -124,7 +116,7 @@
   "deadline" : "2026.11.18 ~ 2026.12.07",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611230028",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : true
 }, {
   "title" : "제14회 국제 e-모빌리티 엑스포 제3회 청소년 국제 컨퍼런스(학술 대회)",
@@ -132,7 +124,7 @@
   "deadline" : "2027.01.11 ~ 2027.02.08",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611250007",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "2026 비 마이 에이전트(Be My Agent) 공모전」",
@@ -140,7 +132,7 @@
   "deadline" : "2026.11.27 ~ 2026.12.11",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611270025",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "제 6회 WONDERCHILD 창의발명대회",
@@ -148,7 +140,7 @@
   "deadline" : "2026.11.16 ~ 2027.01.14",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611270024",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "제2회 WATER KOREA 대학(원)생 논문 공모전",
@@ -156,7 +148,7 @@
   "deadline" : "2026.09.01 ~ 2027.01.15",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611200016",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "2026 초등 국어 교과서 단원 설계 콘테스트",
@@ -164,7 +156,7 @@
   "deadline" : "2026.09.01 ~ 2026.12.31",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010017",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "경운대학교 Quest Odyssey 챌린지",
@@ -172,7 +164,7 @@
   "deadline" : "2026.11.17 ~ 2026.12.07",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010003",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "Scientific Figure 학생상 과학 논문 그림 공모",
@@ -180,7 +172,7 @@
   "deadline" : "2026.11.19 ~ 2027.02.15",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611230005",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "FLIP 48 충주 48시간 지역 문제해결 해커톤",
@@ -188,15 +180,15 @@
   "deadline" : "2026.12.03 ~ 2026.12.14",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612030032",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : true
 }, {
-  "title" : "2027년도 「서울특별시의회 청년 학술 논문 공모전」 주제 제안",
+  "title" : "2027년도 서울특별시의회 청년 학술 논문 공모전 주제 제안",
   "host" : "서울특별시의회",
   "deadline" : "2026.12.07 ~ 2027.01.31",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612030016",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 }, {
   "title" : "데이콘] 월간 해커톤: HUMAN IN THE LOOP",
@@ -204,7 +196,7 @@
   "deadline" : "2026.12.02 ~ 2027.01.04",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612020036",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
   "isDev" : true
 }, {
   "title" : "2027년 부동산경매 낙찰가 맞추기 전국경연대회",
@@ -212,6 +204,14 @@
   "deadline" : "2026.11.27 ~ 2027.01.14",
   "description" : "",
   "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612030001",
-  "collectedDate" : "2026-12-04",
+  "collectedDate" : "2026-12-05",
+  "isDev" : false
+}, {
+  "title" : "Curieus Biosimulation Exercise 2027 (CUBE 2027) 참가자 모집",
+  "host" : "커넥츠",
+  "deadline" : "2026.12.01 ~ 2026.12.31",
+  "description" : "",
+  "link" : "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612040054",
+  "collectedDate" : "2026-12-05",
   "isDev" : false
 } ]
